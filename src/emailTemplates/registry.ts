@@ -1,5 +1,6 @@
 import Promo30Days from "./campaign/Promo30Days.js";
 import BlackFriday2026 from "./campaign/BlackFriday2026.js";
+import BlackFriday2026Html from "./campaign/BlackFriday2026Html.js";
 import AgulhadaParaDayTraders from "./campaign/AgulhadaParaDayTraders.js";
 import {
   mailjetCampaignSubjects,
@@ -15,6 +16,13 @@ import type { EmailCategory } from "../types.js";
 import type { ReactEmailTemplateDefinition } from "./types.js";
 
 export const reactEmailTemplates = {
+  "black-friday-2026-html": {
+    slug: "black-friday-2026-html",
+    name: "Black Friday 2026 (HTML)",
+    category: "campaign",
+    subject: "⚡ É HOJE: até 50% OFF no Agulhada.com (Black Friday)",
+    component: BlackFriday2026Html
+  },
   "black-friday-2026": {
     slug: "black-friday-2026",
     name: "Black Friday 2026",
